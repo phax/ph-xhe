@@ -37,7 +37,9 @@ Add the following to your pom.xml to use this artifact, replacing `x.y.z` with t
 # News and noteworthy
 
 v5.1.1 - work in progress
+* Requires at least ph-commons 12.9.2
 * Removed OSGI bundling
+* Added the new class `CXheVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-xhe-version.properties`
 
 v5.1.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
